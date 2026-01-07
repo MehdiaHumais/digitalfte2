@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(pwsh -Command \".specify/scripts/powershell/create-new-feature.ps1 -Json ''read the constitution file and cheak what is there need to specify'' --number 1 --short-name ''constitution-analysis''\")",
+      "Bash(bash -c \"if command -v pwsh &> /dev/null; then pwsh -Command ''.specify/scripts/powershell/create-new-feature.ps1 -Json \"\"read the constitution file and cheak what is there need to specify\"\" --number 1 --short-name \"\"constitution-analysis\"\"''; else echo ''pwsh not available''; fi\")",
+      "Bash(git rev-parse --git-dir)",
+      "Bash(dir docs\\\\constitution-analysis\\\\)",
+      "Bash(dir docs /s)",
+      "Bash(dir docs\\\\constitution-analysis)",
+      "Bash(ls -la .env.example run_system.*)",
+      "Bash(python .specify/watchers/main_watcher.py)",
+      "Bash(mkdir -p mcp-servers config vault-template)",
+      "Bash(move .specifywatchers main_watcher.py watchers)",
+      "Bash(move .specifywatchersmain_watcher.py watchers)",
+      "Bash(mv .specify/watchers/main_watcher.py watchers/)",
+      "Bash(mkdir -p watchers mcp-servers config vault-template/queues vault-template/logs vault-template/approval)",
+      "Bash(copy .specifywatchersmain_watcher.py watchers)",
+      "Bash(cp .specify/watchers/main_watcher.py watchers/)",
+      "Bash(cp .specify/memory/constitution.md config/)",
+      "Bash(cp specs/001-constitution-analysis/spec.md config/)",
+      "Bash(copy .env.example ./)",
+      "Bash(tree -L 2)",
+      "Bash(dir /s /ad)"
+    ]
+  }
+}

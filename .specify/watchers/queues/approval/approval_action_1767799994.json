@@ -1,0 +1,19 @@
+{
+  "id": "action_1767799994",
+  "timestamp": "2026-01-07T20:33:14.116220",
+  "action_type": "bank_transaction_approval",
+  "details": {
+    "transaction": {
+      "amount": 75.5,
+      "description": "Online purchase",
+      "vendor": "Example Store",
+      "timestamp": "2026-01-07T20:33:14.116188"
+    },
+    "reason": "Transaction over approval threshold of $50.0"
+  },
+  "requires_approval": true,
+  "status": "pending",
+  "parameters": {},
+  "result": null,
+  "approval_status": "pending"
+}
